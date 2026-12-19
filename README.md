@@ -46,4 +46,4 @@ Run `./mm-render --help` for all options. See [the full CLI guide](CLI-GUIDE.md)
 
 The [Mandelbrot Metal research repository](https://github.com/MDStebel/Mandelbrot-Metal-Research) contains the technical white paper, its experimental data and a Python verification script. Section 13 of Revision 29e describes the movie renderer and checkpoint recovery. Section 16.4 compares the Mac preview’s escape detection with direct high-precision calculations.
 
-Copyright © 2025–2026 Mandelbrot Metal. All rights reserved.
+Copyright © 2025–2027 Mandelbrot Metal. All rights reserved.
