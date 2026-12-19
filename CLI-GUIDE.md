@@ -93,4 +93,4 @@ A resume uses its saved settings. Only the output destination, development `.met
 
 The renderer holds a macOS activity assertion to prevent **idle system sleep** while working. Display sleep is allowed. Manual sleep, closing a laptop lid, shutdown and power loss can still stop processing. Resume the checkpoint after waking or restarting the Mac.
 
-Copyright © 2025–2026 Mandelbrot Metal. All rights reserved.
+Copyright © 2025–2027 Mandelbrot Metal. All rights reserved.
